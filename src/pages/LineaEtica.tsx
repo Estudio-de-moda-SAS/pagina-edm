@@ -11,7 +11,7 @@ import compromiso from "../assets/linea etica/Compromiso.png";
 // PDF
 
 import sangrilaftpdf from "../assets/pdf/MA_Sagrilaft_Estudio_de_Moda_SAS.pdf";
-import tratamientoDatospdf from "../assets/pdf/PL-Politica-de-Tratamiento-de-Datos.pdf";
+import tratamientoDatospdf from "../assets/pdf/PL-Politica-de-Tratamiento-de-Datos-2026.pdf";
 import politicaantipdf from "../assets/pdf/PL-Politica-Antisoborno-y-Anticorrupcion.pdf";
 import codigopdf from "../assets/pdf/PL-Codigo-de-Etica.pdf";
 import compromisopdf from "../assets/pdf/compromiso-de-alta-direccion.pdf";
